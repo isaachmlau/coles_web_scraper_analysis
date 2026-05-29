@@ -1,0 +1,5 @@
+scorer,mean_score,median_score,n_accepted,n_high_conf,precision_proxy,runtime_seconds
+ratio,78.9,77.78,192,51,0.266,4.22
+token_sort_ratio,80.78,80.0,195,60,0.308,32.67
+token_set_ratio,99.63,100.0,200,197,0.985,81.94
+partial_ratio,100.0,100.0,200,200,1.0,85.19

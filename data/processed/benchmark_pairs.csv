@@ -1,0 +1,201 @@
+pair_id,coles_name,coles_brand,coles_category,matched_name,matched_brand,match_score,correct
+0,Fruity Selection Box,Tea Tonic,drinks,Fruit selection,Twinings,85.7,Y
+1,2 Minute Instant Noodles Chicken Flavour 12 Pack,Maggi,pantry,Instant Noodles Spicy Chicken Flavour,"Sun Yan, Noodzie",80,Y
+2,Beef Biltong Air Dried,Continental Kosher Butchers,dietary-world-foods,Air Dried Beef,Vacadillos,77.8,Y
+3,Cheese Extra Sharp Grated Parmesan,Perfect Italiano,dairy-eggs-fridge,Real grated Parmesan cheese,,78.7,Y
+4,Family Ranch Salad Kit,Coles Kitchen,fruit-vegetables,Creamy Ranch Salad Kit,Coles Kitchen,86.4,Y
+5,Fresh Full Cream Milk,Tempo,dairy-eggs-fridge,Fresh Milk Full Cream,"Lanka Dairies (PVT) Ltd., Ambewela",100,Y
+6,X Gami Fried Chicken With Korean Soy Garlic Sauce,Coles,meat-seafood,Taiwanese Popcorn Chicken With Soy Garlic Sauce,Laoban,68.8,N
+7,Deli Cuts Country Honey Leg Ham,Don,dairy-eggs-fridge,Honey Deli Style Ham,Bar-S,66.7,Y
+8,Ristretto Specialty Blend Instant Coffee,Moccona,drinks,Oro Crema special blend coffee,"Coffee zarra,Zarra coffee,Зара кафе,Зара трейд 08,Кафе зара",71.4,N
+9,Doppio Zero Light Blue 00 Multipurpose Flour,Caputo,pantry,All Purpose High Fiber Flour,Bob’s Red mill,58.3,N
+10,Caster Sugar,CSR,pantry,Caster sugar,Sainsbury's,100,Y
+11,Plus Protein Vanilla No Added Sugar Milk,Oak,dairy-eggs-fridge,"Low Sugar Protein Bar, Vanilla Flavor",USN,72.7,N
+12,Toasted Nutty Muesli,Coles,pantry,Untoasted muesli,,83.3,N
+13,Korma Chicken Rice Salad - 2 Person Meal Kit 980g,QuiteLike,dairy-eggs-fridge,Korean Style Chicken And Rice,Big C,59,N
+14,Chocolate 35g Protein,Crankt,pantry,Protein 50 Chocolate,Sponser,92.7,Y
+15,Blossom Beancurd Stick,Plum,pantry,Beancurd Stick,Double Happiness,77.8,Y
+16,Extra Virgin Coconut Oil,Coles,pantry,Extra Virgin Coconut Oil,,100,Y
+17,Naked Sliced Ginger,Buderim,pantry,Sliced Pickled Ginger,Obento,85,Y
+18,Plant-Based Ham Style Sliced,Meliora,dairy-eggs-fridge,Sliced Honey Style Ham,coles,76,N
+19,Strawberry Clouds,Trolli,chips-chocolates-snacks,Go Cl strawberry,Go Cool,84.8,N
+20,Pita Pocket Original,Mission,bakery,Pita Bread Original Pockets,Trader Joe's,85.1,Y
+21,Country Loaf Mixed Grain,Coles,bakery,German Country Loaf,Brotbox,79.1,N
+22,Barramundi Fillets,Kb's,frozen,Barramundi Fillets Skin Off,KB's,80,Y
+23,Free Range Egg Seafood Squeezy Sauce,Praise,pantry,Lee Kum Kee Seasoned Soy Sauce For Seafood 207ml,Lee Kum Kee,61.9,N
+24,Nod Off Organic Tea,Yarra Valley,drinks,Organic Oolong Tea,Prince of Peace,75.7,N
+25,Australian Currants,Sunbeam,pantry,Australian Sultanas,Sweetvine,78.9,N
+26,Yoghurt Blueberry,Allure By Tempo Dairy,dairy-eggs-fridge,blueberry yoghurt,noosa,100,Y
+27,Seasoning Chicken Salt,Nice N' Tasty,pantry,Chicken seasoning,SG,87.2,Y
+28,Protein Smoothie Double Espresso,Rokeby,dairy-eggs-fridge,Protein Double Espresso,dare,83.6,Y
+29,Goats Long Life Milk,Living Planet,dairy-eggs-fridge,Long Life Milk,Sainsbury's,82.4,N
+30,Tetra Drink Golden Pash,Golden Circle,drinks,Golden Power Drink,,78,N
+31,So Good High Protein Almond Milk,Sanitarium,dairy-eggs-fridge,High Protein Almond Milk,137 Degrees,85.7,Y
+32,Boost Yoghurt Mango Magic,Vaalia,dairy-eggs-fridge,Yogurt magro biologico,Naturasì,76.6,N
+33,20g Protein Greek Yogurt Strawberry,Chobani,dairy-eggs-fridge,Strawberry Protein Fat Free Yogurt,Sainsbury's,87,Y
+34,Peri Peri Perinaise Mild,Nando's,pantry,Peri Peri Sauce Mild,Nando's,77.3,Y
+35,Original Prawn Cracker,Hanami,pantry,Original Prawn Cracker,Calbee,100,Y
+36,Pears In Blackcurrant Jelly 4 Pack,Coles,pantry,Yoyos Blackcurrant Family Pack,Bear,71.9,N
+37,Macaroni  No 38,San Remo,pantry,Nos macarons,,76.9,N
+38,Organic Crunchy Hazelnut Chocolate Spread,Pana,pantry,Biona Organic Chocolate Hazelnut Spread,Biona,82.5,Y
+39,Smart Sweets Berry Gummies,Double D,chips-chocolates-snacks,Haribo Sweets Berries,Haribo,72.3,N
+40,Pub Size Chicken & Bacon Bake,McCain,dietary-world-foods,Chicken & bacon pasta bake,Marks & Spencer,83.6,Y
+41,Lemonade Soft Drink Bottle,Sprite,drinks,Blackberry Lemonade Drink Mix,Great Value,69.1,N
+42,Besan Flour,Maharajah's Choice,pantry,bread flour,food club,81.8,N
+43,Italian Mix Herbs,Hoyts,pantry,Italian Herb Mix,Hoyts,97,Y
+44,Pink And White Marshmallows Jumbo Pack,Pascall,chips-chocolates-snacks,Pink and white mini marshmallows,Sainsbury's,80,Y
+45,X Chupa Chups Protein Water Grape,BSc,pantry,Cola Chupa Chups - Protein Water,BSc Chupa Chups,83.1,Y
+46,Chicken Cashew Meal Kit,Marion's Kitchen,pantry,CHICKEN CAESAR SALAD KIT,Kroger,76.6,N
+47,Berry Storm Water Bottle,Pump,drinks,Smart water bottle,Glaceau,71.4,N
+48,Rolada Fig Walnut,Star Foods,dietary-world-foods,Maple & Walnut Granola,Hudson Henry Baking Co.,66.7,N
+49,Traditional Gravy Mix,Gravox,pantry,Traditional Gravy,Gravox,89.5,Y
+50,Beef Ragu Lasagne,Coles Kitchen,frozen,Beef lasagne,Sainsbury's,82.8,Y
+51,Vegan Vanilla Marshmallows Mini Size,Dandies,chips-chocolates-snacks,Vanilla Flavored Mini Vegan Marshmallows,DANDIES,81.6,Y
+52,Blueberry Twist Yoghurt,Gippsland Dairy,dairy-eggs-fridge,Blueberry twist yogurt,Gippsland dairy,97.8,Y
+53,Steamed Coconut Chilli & Lemongrass Rice,Tilda,pantry,"Coconut, Chilli & Lemongrass Rice",Ben's Original,87.7,Y
+54,Plata Tequila 700ml,Herradura,dietary-world-foods,Hola Tequila Flavor,,63.2,N
+55,Whiting Fillets,Sealord Tempura,frozen,Whiting Fillets,Just Caught,100,Y
+56,Cape Wickham Double Brie,King Island Dairy,dairy-eggs-fridge,Double Up Big Cake,Szerencsi,66.7,N
+57,Meal Box Teriyaki Chicken With Rice,Nombox,pantry,teriyaki chicken with basmati rice,Woolworths,81.2,Y
+58,Party Mix,Coles,chips-chocolates-snacks,Party mix,Humpty Dumpty,100,Y
+59,Licorice Chocolate Coated,Really Good,chips-chocolates-snacks,Chocolate coated rice,Leader Price,91.3,N
+60,Stacker Leg Ham Cheese & Crackers,Primo,dairy-eggs-fridge,STACKERS LEG HAM CHEDDAR CHEESE & CRACKERS,Primo,88,Y
+61,Sweetened Condensed Milk Tube,Nestle,pantry,Sweetened condensed milk,Nestlé,90.6,Y
+62,Milk Chocolate Assorted Gift Box,Celebrations,chips-chocolates-snacks,Milk Chocolate Assortment,Russell Stover,77.2,Y
+63,Alpha Test,Muscletech,pantry,alphabet,netto,77.8,N
+64,Borlotti Beans,Royal Fields,pantry,Borlotti Beans,M&S,100,Y
+65,Classic Chorizo 2 Pack,Primo,dairy-eggs-fridge,Classic Choco Snack,,78,N
+66,Dip Smashed Avocado,Obela,dairy-eggs-fridge,Smashed avocado,Tesco,88.2,Y
+67,High Protein Powder Vanilla,Musashi,pantry,Vanilla Chai Protein Powder,Nutra Pulse,92.6,N
+68,Turkish Delight Dark Chocolate Bar,Cadbury,chips-chocolates-snacks,After Eight Dark Chocolate Thins,Nestlé,81.8,N
+69,Ginger Prawn Dumplings 15 Pieces,Mr Chen's,dietary-world-foods,Ginger Prawn Dumplings,Chan's Yum Cha At Home,81.5,Y
+70,Snacks Masala Peanuts,Town Bus,pantry,Chocola Peanut Snacks,Penny,76.2,N
+71,Decaffeinated Ground Coffee Medium Roast,Lavazza,drinks,Decaffeinated instant coffee,Nescafé,70.6,N
+72,Three Peaks Tassie Trio Cheese,Ashgrove,dairy-eggs-fridge,THREE CHEESE PASTA SAUCE,FAREWAY,74.1,N
+73,Sensation Cheesy Broccoli & Potato Soup Serves 2,Continental,pantry,2 Cheese & Broccoli Escalopes,Quorn,64.9,N
+74,Topokki Cup Original,The Han Kitchen,pantry,Tokke original,Valor,76.5,Y
+75,Zero Sugar Lime Soft Drink,Solo,drinks,Energy Drink Zero Sugar,M-Budget,73.5,N
+76,Cardamom Tea Bags,AL Chai,pantry,Cardamom Tea,Mahmoud,82.8,Y
+77,Koala's March Chocolate Biscuits,Lotte,pantry,Koala's march chocolate,Lotte,83.6,Y
+78,Potato & Egg Bacon,Coles Kitchen,fruit-vegetables,Bacon & Egg Pie,Bake Shack,78.8,N
+79,Sports Drink Grape,Maximus,drinks,Grape sports drink,Powerade,100,Y
+80,Spinach & Rocket,Coles,fruit-vegetables,Spinach Frozen,Boni,73.3,N
+81,Creamy Sundried Tomato & Garlic Pasta Bake Sauce,Leggo's,pantry,PASTA BAKE with creamy sundried tomato & garlic,Leggo's,88.4,Y
+82,Split Yellow Peas,McKenzie's,pantry,Yellow split peas,Iberia,100,Y
+83,Steam Fresh Carrot Broccoli & Corn Mix 5 Pack,Birds Eye,frozen,"Steamfresh Carrot, Broccoli & Corn",Birds Eye,70.9,Y
+84,Chicken Snacks Lunchbox Multipack 8 Pack,Twisties,chips-chocolates-snacks,Lion Peanut Snacksize 6er Multipack,,64,N
+85,Dairy Milk Marble Chocolate Block,Cadbury,chips-chocolates-snacks,Chocolate Block Dairy Milk,Cadbury,88.1,Y
+86,Crackers Country Cheese,Arnott's,chips-chocolates-snacks,Cheese Crackers,Marks & Spencer,78.9,Y
+87,Fajita Spice Mix,Old El Paso,pantry,Mexican fajita spice mix,Poco Loco,80,Y
+88,Elite Magnesium Post - Workout High Performance Gummies Raspberry Crush,SUP,pantry,Gorilla Mode Pre Workout Blue Raspberry,Gorilla Mind,54.5,N
+89,Cafe VS 700ml,VIVIR,dietary-world-foods,"Sirop De Canne, 700ml",,64.7,N
+90,Lindor Assorted Chocolate Balls Gift Box,Lindt,chips-chocolates-snacks,Lindor Assorted Chocolate,Lindt,76.9,Y
+91,Cheesecake Protein Bar Lemon,Muscle Nation,pantry,Lemon Cheesacake Protein Bar,Xxl Nutrition,96.4,Y
+92,Slow Cooked Beef In Red Wine Sauce,Coles Made Easy,meat-seafood,Slow Cooked Beef In Red Wine Gravy,Served By CO OP,82.4,Y
+93,Rose 750ml,&Then,drinks,La rose,,70.6,N
+94,Sandwich Double Chocolate,Pat & Stick's,frozen,Double Chocolate Sandwiches,Cado,96.2,Y
+95,Hot Umami Honey,Umamipapi,chips-chocolates-snacks,Hot Umami Honey,Umami Papi,100,Y
+96,Peanut Butter Chocolate Ice Cream Cone 4 Pack,Reese's,frozen,Chocolate Peanut Butter Ice Cream,Compliments,84.6,Y
+97,Southern Blue Whiting Bites,Sealord,frozen,Air Baked Southern Blue Whiting,Birds Eye,82.8,Y
+98,Kimchi & Cheese Rice Balls,Bibigo,dietary-world-foods,Mon Mio Cheese Balls,,69.6,N
+99,High Protein Classic Hommus,Obela,dairy-eggs-fridge,Protein muesli classic,"Betty Bossi,Coop",77.6,N
+100,Crumbed Walnuts,Coles,chips-chocolates-snacks,Walnuts jumbo,,78.6,N
+101,Coconut Milk,Milklab,dairy-eggs-fridge,Coconut Milk,Goya,100,Y
+102,Diced Tomatoes,Carmelina,pantry,Diced Tomatoes,Signature Select,100,Y
+103,Sunflower Oil,Miller,pantry,Sunflower Oil,Sainsbury's,100,Y
+104,Basil Pesto,Coles Nature's Kitchen,pantry,Basil Pesto,"Sainsbury's taste the difference, Sainsbury's",100,Y
+105,Sparkling Tea Peach Apple Green Tea,Twinings,drinks,Smart Water Sparkling green apple,Glaceau,79.4,N
+106,Gluten Free Brown Rice Noodle Cups Chicken,Coles I'm Free From,pantry,Brown rice noodles chicken flavor,Yum Yum,74.7,Y
+107,Free Range Pork Mince Wa,Coles,meat-seafood,Free Range Chicken Mince,Woolworths,66.7,N
+108,Moscato Rose Zero 750ml,Brown Brothers,drinks,Coke Zero 500ml Can,Coca Cola,71.4,N
+109,Margaret River Cabernet Sauvignon 750ml,James Busby,dietary-world-foods,Light Live Cabernet Sauvignon,Light Live,73.5,Y
+110,Popcorn Variety Multipack,Cobs,chips-chocolates-snacks,Micro Popcorn sare,Chio,69.8,Y
+111,Crunchie Chocolate Sharepack 12 Pack,Cadbury,chips-chocolates-snacks,Crunchie Rocks Chocolate Bag,Cadbury,71.9,Y
+112,Ground Extra Hot Cayenne Pepper,MasterFoods,pantry,Hot Cayenne Pepper,,73.5,Y
+113,Soda Water With Lime,Coles,drinks,Farmed Atlantic Salmon with Water,Kirkland Signature,67.9,N
+114,Pork Gyoza,KB's,dietary-world-foods,pork gyoza,itsu,100,Y
+115,Mini Caramel 144gm,Eti Pop Kek,pantry,Mini caramels,Guinness,77.4,N
+116,Noodles Chicken Cups,Fantastic,pantry,Cup Noodles Chicken,"Cup Noodles, Nissin",97.4,Y
+117,Smoothie Chews Lollies,The Natural Confectionery Co.,chips-chocolates-snacks,Smoothie gelatelli,Gelatelli,70,N
+118,Camomile Honey And Vanilla Infusions Tea Bags,Twinings,drinks,Camomile & Honey Single Tea Bags,Twinings,72.7,Y
+119,Jaffa Cakes Biscuits,Mcvities,chips-chocolates-snacks,Biscuit cake,,75,N
+120,Cola Can,Dr Pepper,pantry,Cola Cao,Cola Cao,87.5,N
+121,Dark Aluminium Nespresso Compatible Coffee Capsules,Daley Street,drinks,Capsules de café Éthiopie compatible espresso,L'origine Du Goût,66.7,N
+122,Extra Soft Butter Less Fat,Devondale,dairy-eggs-fridge,Naturally Soft Salted Butter,Pure Valley,70.4,Y
+123,Tomato Sauce Value Pack,Fountain,pantry,La sauce tomate,,73.7,N
+124,Twin Snakes Sweet & Sour,Haribo,chips-chocolates-snacks,Sweet & Sour Sauce,Aroy-D,76.2,N
+125,Protein+ Choc Malt Fibre Pro Bars,Noshu,pantry,Protein fiber protein choc malt,nōshu,81.2,Y
+126,Regular Pork Mince,Coles,meat-seafood,Regular Beef Mince,Woolworthes,72.2,N
+127,Cucumbers Continental Loose,Coles,fruit-vegetables,Canned Pickled Cucumbers,,66.7,N
+128,Organic Sangiovese 750ml,Love Not War,dietary-world-foods,Organic Lin Seed,Happy belly,65,N
+129,BBQ Cheese And Bacon Pizza Roll,Coles,bakery,Cheese and Bacon Pizza,McCain,83,Y
+130,Bar Pistachio Papi,Muscle Nation Papi Pro,pantry,Pistachio Bars,Konscious Kitchen,81.2,Y
+131,Quiche Lorraine,Home Chef,dairy-eggs-fridge,Quiche Lorraine,M&S Food,100,Y
+132,Cauliflower Half,Coles,fruit-vegetables,Cauliflower & kale,Waitrose,82.4,N
+133,Perino Tomatoes Entertainer Medley,Coles,fruit-vegetables,Tomates entieres pelees,D'Aucy,66.7,N
+134,Eats Mac & Cheese Quesadilla,Street,frozen,"HAM, EGG & CHEESE QUESADILLAS",Rise & Puff,80.7,N
+135,Soya Wadi,Maharajah's Choice,pantry,Soy Wip,Soyatoo,75,N
+136,Plant Based Chorizo Sausage,Veef,dairy-eggs-fridge,Plant Based Chorizo,Farm Boy,82.6,Y
+137,High Protein Powder Chocolate,Muscle Nation,pantry,Chocolate Protein Powder,Unjury,90.6,Y
+138,Beef Scotch Steak Fillet 2 Pack,Coles,meat-seafood,Beef steak fillets,,73.5,N
+139,Dark Red Kidney Beans,Royal Fields,pantry,Dark Red Kidney Beans,Simple Truth,100,Y
+140,Pasta Zite Rigate No. 27,Divella,pantry,Penne Ziti Rigate 27,Divella,68.2,Y
+141,Sardines Rosemary And Sea Salt,Brunswick,pantry,Rosemary Sea Salt Bread,Nature's Promise,75.5,N
+142,Rich & Creamy Mayonnaise,Coles,pantry,Minees Rich & Creamy,,77.3,N
+143,Chamomile & Spearmint Herbal Infusions Tea Bags 10 Pack,Twinings,drinks,Infusion La Barraca Te Hierbas Natural 10B /,La barraca,62.6,N
+144,Mighty Grain Cereal,Coles,pantry,5 grain hot cereal,,81.1,N
+145,Yorkshire Tea Proper Strong,Taylors Of Harrogate,drinks,The Mercers of Yorkshire,,70.6,N
+146,Wafer Crackers,Coles,chips-chocolates-snacks,Crackers sale,,81.5,N
+147,Eggs For Everyone Cage Free 12 Pack,Pace Farm,dairy-eggs-fridge,Extra Large Cage Free Eggs,Wellsley Farms,62.3,Y
+148,Green Tea,Arizona,pantry,Green Tea,Sainsbury's,100,Y
+149,Carrot Loaf Cake,Coles,bakery,Carrot Layer Cake,Rubicon Bakers,84.8,Y
+150,High Protein Granola Honey Nut,Kellogg's,pantry,High Protein Granola Honey Nut,Sunsol,100,Y
+151,Pure Saffron,MasterFoods,pantry,Safran Poudre,"Ducros, McCormick",80,Y
+152,Tasmanian Vintage Cheddar Wineglass Bay,Ashgrove,dairy-eggs-fridge,Strong & Vintage White Irish Cheddar,Wexford,61.3,N
+153,Grain Waves Chips Kids' Lunchbox Multipack 8 Pack,Sunbites,chips-chocolates-snacks,Chips à l'ancienne multipack,Snack Day,54.5,N
+154,Cherry Ripe Double Dipped Dark Chocolate Bar,Cadbury,chips-chocolates-snacks,Thin Dipped Almonds Double Dark Chocolate,Blue Diamond Almonds,75.3,N
+155,Bagels Thins Natural,Abe's,bakery,NY bagels nature,,77.8,Y
+156,Mushroom,Riviana Risotto,pantry,Mushroom,Sainsbury's,100,Y
+157,Sweet & Sour Sauce,Hellmann's,pantry,Sweet & Sour Sauce,Aroy-D,100,Y
+158,Mango Yoghurt,Yoplait,dairy-eggs-fridge,Mango Yoghurt,,100,Y
+159,Baked Beans in Tomato Sauce Beans 3 Pack,Heinz,pantry,Giant Baked Beans in Tomato Sauce,Giant,82.2,Y
+160,Picnic Milk Chocolate Bar,Cadbury,chips-chocolates-snacks,Milk Chocolate Rice Bar,Bosto,87.5,N
+161,The Healthy Meal Shake Smooth & Creamy Vanilla,Tropeaka,pantry,Vanilla Cream Meal Replacement Smoothie Mix,SlimFast,69.7,N
+162,4 Veg Chips Original,DJ&A,pantry,Chips originales,Consum,83.3,Y
+163,Bombay Mixture,Kozhikoden's,pantry,Bombay Mix,Marks & Spencer,83.3,Y
+164,Creamy Classic Iced Latte,Bulla,frozen,Classic Ice Cream,Nestlé,81,N
+165,Pork Stir Fry,Coles,meat-seafood,Sesame Pork Stir Fry,Trifecta,78.8,Y
+166,Broad Fava Beans,Cortas,pantry,Broad Beans,Yu Yee Brand,81.5,Y
+167,Still Mineral Water,Yaru,drinks,Still Spring Mineral Water,Highland Spring,84.4,Y
+168,RSPCA Approved Chicken Spare Rib Smokey BBQ,Coles,meat-seafood,RSPCA Approved Chicken Mince,Woolworths,67.6,N
+169,Espresso Onyx Intensity 12 Coffee Capsules,L'Or,pantry,Capsules Espresso Intenso,Casino,74.6,N
+170,Unsalted Butter,CopperTree Farms,dairy-eggs-fridge,UNSALTED BUTTER,LAND O LAKES,100,Y
+171,Cookies Premier Choc Chip,Arnott's,chips-chocolates-snacks,Choc Chip Protein Cookies,Bake Strong Co.,88,Y
+172,Air Fries Tomato Sauce,Infuzions,chips-chocolates-snacks,Air Fries - Tomato Sauce,Infuzions,95.7,Y
+173,Speculaas Spiced Cookies,The Dutch Company,pantry,Speculoos Cookies,Trader Joe's,73.2,Y
+174,Little Entertainer Classic,Mersey Valley,dairy-eggs-fridge,Peterstaler Classic,,71.1,N
+175,Mac And Cheese Original Pasta Macaroni Noodles,Kraft,pantry,Kd original macaroni and cheese,Kraft,75.3,Y
+176,Soft Protein Bar Banana Chocolate,BSc,pantry,Bannana Chocolate Protein Bar,Body Science,90.3,Y
+177,Yellow Chicken Powder,Knorr,pantry,chicken powder,,80,Y
+178,Slow Cooked Steak & Pepper Pies 2 Pack,Charlotte's Bakery,frozen,RICE CRACKERS SEA SALT & BLACK PEPPER,Great Value,66.7,N
+179,Premium Pears,Coles,pantry,Pesto premium,Develey,84.6,N
+180,Chicken Salt Mayonnaise,Fancy Hank's,pantry,Sandwich chicken mayonnaise,,84,Y
+181,Mango Drink,Frooti,pantry,Mango drink,,100,Y
+182,Brewed Drink Ginger Beer 4x375ml,Bundaberg,drinks,Franklin & son Brewed ginger beer,,70.8,Y
+183,Salmon Fillets Skin On With Lemon Pepper Marinade 2 Pack,Coles,frozen,Salmon Fillet With Lemon And Pepper Butter,Lighthouse Bay,65.3,Y
+184,Zero Sugar Dry Ginger Ale Soft Drink Mixers Multipack 300ml x 4 Pack,Schweppes,drinks,Schweppes Dry Ginger Ale Drink 330ML,"Scheweppes, Schweppes",57.7,Y
+185,Meals Italian Meatballs & Mash,Yes Chef,dairy-eggs-fridge,Italian Meatballs,Sprouts,72.3,N
+186,Jalapeno & Cheese Bites,Patties,dietary-world-foods,Jalapeno & Cheese Bagel,,87,Y
+187,Deluxe Carrot Layer Cake Mix,Green's,pantry,Carrot Layer Cake,Rubicon Bakers,75.6,N
+188,Chilli Con Carne & Rice,Coles Kitchen,dairy-eggs-fridge,Chilli Con Carne & Rice,Coles Kitchen,100,Y
+189,Stuffed Olives Parmesan,Always Fresh,pantry,Pimento stuffed olives,Sainsbury's,84.4,Y
+190,Light Cream Cheese Tub,Philadelphia,dairy-eggs-fridge,Light Cream Cheese,Wegmans,90,Y
+191,Arborio Rice,Cucina Matese,pantry,Riz arborio,"Italiamo, Golden Sun",87,Y
+192,Leeks Loose,Coles,fruit-vegetables,Loose lemons,Waitrose,78.3,N
+193,Jin Ramen Mild Instant Noodles 5x120g,Otoki,pantry,Jin Ramen MILD nouilles instantanées,,76.7,Y
+194,Original Vanilla Ice Cream,Peters,dietary-world-foods,Natural Vanilla Ice Cream,Guernsey Farms Dairy,82.4,Y
+195,Classico Ground Coffee,Illy,drinks,Classic Roast Ground Coffee,Folgers,85.7,Y
+196,Hazelnut Praline Iced Latte Coffee Sachets,Nescafe,pantry,iced protein coffee Hazelnut,oats overnight,71.4,N
+197,Lactose Free Yoghurt Vanilla Bean,Liddells,dairy-eggs-fridge,Lacto Free Vanilla Yogurt,Arla Foods,86.2,Y
+198,Classic Italian Minestrone Soup Can,Heinz,pantry,Italian minestrone cup soup,,80.6,Y
+199,Danish Salami,Thomson's Deli,dairy-eggs-fridge,Danish Salami,Primo,100,Y
